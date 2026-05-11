@@ -1,0 +1,24 @@
+# Ignore virtual environment
+myenv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Playwright/browser temp files
+playwright-report/
+test-results/
+
+# Ignore OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Ignore everything except crawler.py
+*
+
+# Allow crawler.py
+!crawler.py
+
+# Allow .gitignore itself
+!.gitignore
